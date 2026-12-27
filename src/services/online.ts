@@ -17,7 +17,7 @@ export function ContinuePlay(RoomCode:string,SessionToken:string){return Rpc('co
 export function GuessWord(RoomCode:string,SessionToken:string,Guess:string){return Rpc('guess_word',{room_code_input:RoomCode,session_token_input:SessionToken,guess_input:Guess})}
 export function ResolveVoiceGuess(RoomCode:string,SessionToken:string,Correct:boolean){return Rpc('resolve_voice_guess',{room_code_input:RoomCode,session_token_input:SessionToken,correct_input:Correct})}
 export function BeginVoting(RoomCode:string,SessionToken:string){return Rpc('begin_voting',{room_code_input:RoomCode,session_token_input:SessionToken})}
-export function CastVote(RoomCode:string,SessionToken:string,TargetPlayerId:string){return Rpc('cast_vote',{room_code_input:RoomCode,session_token_input:SessionToken,target_player_id_input:TargetPlayerId})}
+export function CastVote(RoomCode:string,SessionToken:string,TargetPlayerIds:string[]){return Rpc('cast_votes',{room_code_input:RoomCode,session_token_input:SessionToken,target_player_ids_input:TargetPlayerIds})}
 export function ReturnToLobby(RoomCode:string,SessionToken:string){return Rpc('return_to_lobby',{room_code_input:RoomCode,session_token_input:SessionToken})}
 export function NextOnlineRound(RoomCode:string,SessionToken:string){return StartOnlineRound(RoomCode,SessionToken)}
 let SubscriptionCounter=0
